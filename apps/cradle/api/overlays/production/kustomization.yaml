@@ -5,4 +5,4 @@ kind: Kustomization
 images:
 - name: ghcr.io/harris-consult/cradle-api
   newName: ghcr.io/harris-consult/cradle-api
-  newTag: 4b1d24707e4a37a8ae33743ce7abe9339e706358
+  newTag: 6df190f890ac3d2506a97c75ad90964f1d9cf1b7
