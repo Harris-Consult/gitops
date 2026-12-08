@@ -5,4 +5,4 @@ kind: Kustomization
 images:
 - name: ghcr.io/harris-consult/cradle-web
   newName: ghcr.io/harris-consult/cradle-web
-  newTag: 458be8888abe55300ea4f4cca4bc8af5ac4ea947
+  newTag: 2aee2d1a724499233e98ef8b26f9aad8d4f519a1
